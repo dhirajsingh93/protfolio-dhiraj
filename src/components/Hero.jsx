@@ -607,7 +607,7 @@ solving problems, and turning ideas into real-world web applications. I'm always
       <div className="foot">
         <span className="flex items-center gap-2">
           <Sparkles className="w-3.5 h-3.5 text-[#FF9A3D]" />
-          
+          Drag to explore my skills. Built with curiosity.
         </span>
         <span className="flex items-center">
           <i className="foot-dot" />
