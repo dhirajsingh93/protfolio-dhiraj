@@ -10,6 +10,7 @@ import Services from "./components/Services";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import FloatingContact from "./components/FloatingContact";
 
 export default function App() {
   const [activeCaseStudySlug, setActiveCaseStudySlug] = useState(null);
@@ -21,6 +22,9 @@ export default function App() {
 
       {/* Navbar */}
       <Navbar />
+
+      {/* Floating Call & WhatsApp Buttons */}
+      <FloatingContact />
 
       {/* Main Content */}
       {activeCaseStudySlug ? (
