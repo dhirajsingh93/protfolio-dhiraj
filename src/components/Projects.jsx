@@ -82,7 +82,7 @@ const allProjects = [
   
   {
     id: "vk-engineers",
-    number: "02",
+    number: "03",
     title: "VK Engineers",
     category: "Client Project",
     description:
@@ -99,7 +99,7 @@ const allProjects = [
   },
   {
     id: "umadeep-school",
-    number: "03",
+    number: "04",
     title: "Umadeep School",
     category: "Client Project",
     description:
@@ -116,7 +116,7 @@ const allProjects = [
   },
   {
     id: "solo-fitness",
-    number: "04",
+    number: "05",
     title: "Solo Fitness",
     category: "RPG Fitness System",
     description:
@@ -133,7 +133,7 @@ const allProjects = [
   },
   {
     id: "neo-gym",
-    number: "05",
+    number: "06",
     title: "NEO GYMM",
     category: "Modern Fitness Website",
     description:
@@ -150,7 +150,7 @@ const allProjects = [
   },
   {
     id: "weather-app",
-    number: "06",
+    number: "07",
     title: "Weather App",
     category: "Real-Time Weather",
     description:
@@ -167,7 +167,7 @@ const allProjects = [
   },
   {
     id: "calculator",
-    number: "07",
+    number: "08",
     title: "Calculator",
     category: "Interactive Calculator",
     description:
@@ -184,7 +184,7 @@ const allProjects = [
   },
   {
     id: "techpilot",
-    number: "08",
+    number: "09",
     title: "TechPilot",
     category: "Gaming Product Showcase",
     description:
@@ -206,7 +206,7 @@ const allProjects = [
 ========================================================= */
 
 const CATEGORIES = [
-  { id: "all", label: "All Projects", count: 8 },
+  { id: "all", label: "All Projects", count: 9 },
   { id: "client-featured", label: "Client & Featured", count: 3 },
   { id: "other", label: "Creative & Web", count: 5 },
 ];
